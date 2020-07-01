@@ -1,1 +1,1 @@
-![SPIRITTOWER (1)](https://user-images.githubusercontent.com/38565604/86187477-1fb80c80-baf9-11ea-9b13-aa8634354ff9.png)
+![SPIRITTOWER (4)](https://user-images.githubusercontent.com/38565604/86297667-25752700-bbb9-11ea-82f8-1d18fa6733c9.png)
