@@ -12,7 +12,7 @@ Algoritmos de optimización, búsqueda y aprendizaje que está inspirado en los 
 
 * Algoritmo Bresenham:
 
-Algoritmo que determina los puntos en una grid de n-dimensiones, que deben ser trazados con el fin de formar una aproximación a una línea recta entre los puntos dados. Este es utilizado por el chuchu, el cual es un enemigo simple. Su función reside en que…
+Algoritmo que determina los puntos en una grid de n-dimensiones, que deben ser trazados con el fin de formar una aproximación a una línea recta entre los puntos dados. Este es utilizado por el chuchu, el cual es un enemigo simple. Su función reside en que el chuchu siempre tiene que estar persiguiendo al jugador utilizando este algoritmo.
 
 * Breadcrumbing:
 
